@@ -7,3 +7,5 @@ at this moment it only waits for RGB values to set the chosen color but there wi
 
 The Colorpicker-Plugin (HoloColorPicker) can be found here: 
 https://github.com/LarsWerkman/HoloColorPicker
+
+![Screenshot](https://github.com/simondankelmann/LED_Controller/blob/master/Colors.png)
